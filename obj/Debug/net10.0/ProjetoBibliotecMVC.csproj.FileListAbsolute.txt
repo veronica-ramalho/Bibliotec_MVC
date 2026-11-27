@@ -235,3 +235,4 @@ C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\dvkvgwnpck-{0}-uxje27x630-uxje27x630.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\6pb8qmahs9-{0}-srrls8eled-srrls8eled.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\ssklpjw6qt-{0}-6d2fbgxhne-6d2fbgxhne.gz
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\ProjetoBibliotecMVC.sourcelink.json
