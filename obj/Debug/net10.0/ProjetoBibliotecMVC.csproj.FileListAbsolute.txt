@@ -212,7 +212,6 @@ C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\refint\Proj
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\ProjetoBibliotecMVC.pdb
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\ProjetoBibliotecMVC.genruntimeconfig.cache
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\ref\ProjetoBibliotecMVC.dll
-C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\4t3cwu3orv-{0}-0asbakctu1-0asbakctu1.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\4uczq50z9q-{0}-9ha337f376-9ha337f376.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\g525hu7ahb-{0}-9bgtxo6ixt-9bgtxo6ixt.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\argqp829au-{0}-uz60jxd1fp-uz60jxd1fp.gz
@@ -236,3 +235,10 @@ C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\6pb8qmahs9-{0}-srrls8eled-srrls8eled.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\ssklpjw6qt-{0}-6d2fbgxhne-6d2fbgxhne.gz
 C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\ProjetoBibliotecMVC.sourcelink.json
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\bin\Debug\net10.0\DotNetEnv.dll
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\bin\Debug\net10.0\Superpower.dll
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\4t3cwu3orv-{0}-f601x6biu6-f601x6biu6.gz
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\3d5cqy2wji-{0}-4c46bhnowa-4c46bhnowa.gz
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\dwxqyvtaze-{0}-7p406ihawg-7p406ihawg.gz
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\9mwmet1qaa-{0}-j7hahvgyzd-j7hahvgyzd.gz
+C:\Users\57739475874\Documents\ProjetoBibliotecMVC\obj\Debug\net10.0\compressed\2g5p2ul77i-{0}-9p1l5ok7ze-9p1l5ok7ze.gz

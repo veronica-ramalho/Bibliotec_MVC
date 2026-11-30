@@ -108,4 +108,21 @@ public class LoginController : Controller
 
         return RedirectToAction("Index", "Home");
     }
+
+    [HttpPost]
+    public async Task<IActionResult> Logout()
+    {
+        await HttpContext.SignOutAsync(
+            CookieAuthenticationDefaults.AuthenticationScheme
+        );
+
+        // redireciona o usuário para a tela de login
+        return RedirectToAction("Index", "Login");
+    }
+
+    [HttpGet]
+    public IActionResult AcessoNegado()
+    {
+        return View();
+    }
 }
