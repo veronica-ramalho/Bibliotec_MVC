@@ -211,4 +211,72 @@ public class UsuarioController : Controller
 
         return RedirectToAction("Index");
     }
+
+    [HttpGet]
+    public async Task<IActionResult> Index(string? busca, int? idCurso, string? tipoUsuario, bool? excluido)
+    {
+        // Cria a consulta dos usuários e seus relacionamentos (JOIN)
+        var consulta = _context.Usuario
+        // Carrega os dados do aluno e do curso associado a ele
+        // Include: carrega um relacionamento direto da entidade principal (Usuario)
+            .Include(u => u.Aluno)
+        // ThenInclude: carrega um relacionamento direto da entidade incluida anteriormente (Aluno)
+                .ThenInclude(a => a!.IdCursoNavigation)
+            .Include(u => u.Administrador)
+            // AsQueryable: Permite consttruir a consulta antes de execultá-la
+            // possibilita adicionar filtros, odenações e outras condições antes de busca no banco de dados
+            .AsQueryable();
+
+        // se existir alguma coisa na busca, vai procurar por email, nome ou curso
+        if (!string.IsNullOrWhiteSpace(busca))
+        {
+            consulta = consulta.Where(u =>
+                    u.Nome.Contains(busca) ||
+                    u.Email.Contains(busca) ||
+                (u.Aluno != null &&
+                u.Aluno.IdCursoNavigation.Nome.Contains(busca))
+            );
+        }
+
+        // Filtra pelo curso selecionado
+        if (idCurso.HasValue)
+        {
+            consulta = consulta.Where(u =>
+                u.Aluno != null &&
+                u.Aluno.IdCurso == idCurso.Value
+            );
+        }
+
+        // Filtra pelo tipo de usuario
+        if (tipoUsuario == "Aluno")
+        {
+            consulta = consulta.Where(u => u.Aluno != null);
+        }
+        else if (tipoUsuario == "Administrador")
+        {
+            consulta = consulta.Where(u => u.Administrador != null);
+        }
+
+        // Filtra pelo status do usuario
+        if (excluido.HasValue)
+        {
+            consulta = consulta.Where(u => u.Excluido == excluido.Value);
+        }
+
+        // Carrega os cursos disponíveis para o filtro
+        await CarregarCursos();
+
+        // Mantém os valores preenchidos nos campos de busca e filtros
+        ViewBag.Busca = busca;
+        ViewBag.IdCurso = idCurso;
+        ViewBag.TipoUsuario = tipoUsuario;
+        ViewBag.Excluido = excluido;
+
+        // executa a consulta e ordena os usuários pelo nome
+        var usuarios = await consulta
+            .OrderBy(u => u.Nome)
+            .ToListAsync();
+
+        return View(usuarios); // retorna a visualização da Index (listagem de usuários), com os usuários encontrados
+    }
 }
